@@ -1,23 +1,23 @@
-<!-- Копия. Источник: agent-rules/tree/minecraft/mods/auto-trading-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
+<!-- Копия. Источник: agent-rules/profiles/nergan/tree/minecraft/mods/auto-trading-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
 # Auto Trading — инструкции для AI-агентов
 
 Клиентский Fabric-мод только для Minecraft 26.3. Персонаж идёт по маршруту: берёт предметы из входных контейнеров, торгует с выбранными жителями и складывает результат. NeoForge-сборки нет. Modrinth и CDN для этого мода не публикуются: страницы Modrinth нет, новый слот CDN не заводить. Workflow собирает корень на JDK 25 и Gradle `9.7.0` и публикует одну страницу GitHub Release `minecraft-26.3-fabric`.
 
 ## Опыт
 
-Новые уроки — `agent-rules/lessons/inbox/`; постоянные AGENTS свободно не переписывай.
+Новые уроки — `agent-rules/profiles/nergan/lessons/inbox/`; постоянные AGENTS свободно не переписывай.
 
 ## Скиллы
 
-Сборка/загрузчик: `agent-rules/skills/mc-mod-build/SKILL.md`. Перед багфиксом — ponytail. Версии — из `gradle.properties` этого мода.
+Сборка/загрузчик: `agent-rules/profiles/nergan/skills/mc-mod-build/SKILL.md`. Перед багфиксом — ponytail. Версии — из `gradle.properties` этого мода.
 
 ## Правила
 
-- Общие правила (поиск, Kotlin, jar, issues, git): `minecraft/mods/AGENTS.md` и `agent-rules/skills/mc-mod-build/SKILL.md`.
+- Общие правила (поиск, Kotlin, jar, issues, git): `minecraft/mods/AGENTS.md` и `agent-rules/profiles/nergan/skills/mc-mod-build/SKILL.md`.
 
 ## Готово
 
-См. `agent-rules/skills/mc-mod-build/SKILL.md`.
+См. `agent-rules/profiles/nergan/skills/mc-mod-build/SKILL.md`.
 
 ## Уроки 26.3
 
@@ -37,7 +37,7 @@
 
 ## Локальные инструменты
 
-Kidou/CDN: `agent-rules/skills/mc-modpack-cdn/SKILL.md` и `minecraft/modpacks/AGENTS.md`.
+Kidou/CDN: `agent-rules/profiles/nergan/skills/mc-modpack-cdn/SKILL.md` и `minecraft/modpacks/AGENTS.md`.
 
 ## Проверка мода и сборки
 
@@ -45,6 +45,6 @@ Kidou/CDN: `agent-rules/skills/mc-modpack-cdn/SKILL.md` и `minecraft/modpacks/A
 
 ## Craft Anything
 
-См. `agent-rules/skills/craft-anything/SKILL.md`.
+См. `agent-rules/profiles/nergan/skills/craft-anything/SKILL.md`.
 
 Маршрут торговли уже в этом Fabric-моде 26.3. Чужого жителя и чужой мод торговли не вскрывать. NeoForge-сборку, страницу Modrinth и слот CDN из отчёта инструмента не заводить. Чистая комната уместна, только если владелец просит сверить видимый путь, который можно смотреть.
